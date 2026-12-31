@@ -17,14 +17,8 @@ coverage/
 # test reports
 test-reports/
 
-# test outputs
-cypress/videos/
-cypress/screenshots/
-
-# storybook
-.storybook.out
+# test cache
 .cache/
-build-storybook.log
 
 # logs
 yarn-error.log

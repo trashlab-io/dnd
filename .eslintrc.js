@@ -1,6 +1,6 @@
 module.exports = {
   extends: ['airbnb', 'prettier', 'plugin:prettier/recommended'],
-  plugins: ['prettier', '@emotion', 'react', 'react-hooks', 'import', 'es5'],
+  plugins: ['prettier', 'react', 'react-hooks', 'import', 'es5'],
   parser: '@babel/eslint-parser',
   env: {
     es6: true,
@@ -169,7 +169,7 @@ module.exports = {
     'react/prop-types': 'off',
     // Allowing functions to be passed as props
     'react/jsx-no-bind': 'off',
-    // Allowing importing from dev deps (for stories and tests)
+    // Allowing importing from dev deps (for tests)
     'import/no-extraneous-dependencies': 'off',
     // Enforce rules of hooks
     'react-hooks/rules-of-hooks': 'error',
@@ -203,15 +203,10 @@ module.exports = {
       extends: ['plugin:node/recommended'],
       files: [
         '**/*.eslintrc.js',
-        '.stylelintrc.js',
-        'a11y-audit-parse.js',
-        'browser-test-harness.js',
         'babel.config.js',
         'commitlint.config.js',
         'jest.config.js',
-        'lighthouse.config.js',
         'rollup.config.js',
-        'server-ports.js',
         'test/**/*.js?(x)',
       ],
     },

@@ -24,7 +24,7 @@ const config: Config = {
   setupFilesAfterEnv: ['./test/setup/test-setup.ts'],
   testEnvironment: './test/setup/environment.ts',
   // node_modules is default.
-  testPathIgnorePatterns: ['/node_modules/', '/cypress/'],
+  testPathIgnorePatterns: ['/node_modules/'],
   transform: {
     '\\.[jt]sx?$': 'babel-jest',
   },

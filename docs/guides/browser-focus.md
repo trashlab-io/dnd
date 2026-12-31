@@ -24,6 +24,4 @@ Here is what is done:
 
 ## Browser testing
 
-Fun fact: we test this behaviour using [`cypress.io`](http://cypress.io) to ensure that focus management behaves as we expect
-
 [← Back to documentation](/README.md#documentation-)
