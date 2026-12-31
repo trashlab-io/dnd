@@ -27,16 +27,16 @@ Please raise a pull request if you would like to add examples for other virtuali
 
 ### [`react-window`](https://github.com/bvaughn/react-window)
 
-- [List](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-window--list) ([source](/stories/src/virtual/react-window/list.jsx))
-- [Board](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-window--board) ([source](/stories/src/virtual/react-window/board.jsx))
+- [List](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-window--list) ([source](https://github.com/hello-pangea/dnd/tree/v16.3.0/stories/src/virtual/react-window/list.jsx))
+- [Board](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-window--board) ([source](https://github.com/hello-pangea/dnd/tree/v16.3.0/stories/src/virtual/react-window/board.jsx))
 - [Basic list on `codesandbox.io`](https://codesandbox.io/s/simple-virtual-list-dark-c6wqc)
 - [Basic board on `codesandbox.io`](https://codesandbox.io/s/simple-virtual-list-board-vgvzt)
 
 ### [`react-virtualized`](https://github.com/bvaughn/react-virtualized)
 
-- [List](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-virtualized--list) ([source](/stories/src/virtual/react-virtualized/list.jsx))
-- [Board](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-virtualized--board) ([source](/stories/src/virtual/react-virtualized/board.jsx))
-- [List](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-virtualized--window-list) with [`WindowScroller`](https://github.com/bvaughn/react-virtualized/blob/master/docs/WindowScroller.md) ([source](/stories/src/virtual/react-virtualized/window-list.jsx))
+- [List](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-virtualized--list) ([source](https://github.com/hello-pangea/dnd/tree/v16.3.0/stories/src/virtual/react-virtualized/list.jsx))
+- [Board](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-virtualized--board) ([source](https://github.com/hello-pangea/dnd/tree/v16.3.0/stories/src/virtual/react-virtualized/board.jsx))
+- [List](https://dnd.hellopangea.com/?path=/story/examples-virtual-react-virtualized--window-list) with [`WindowScroller`](https://github.com/bvaughn/react-virtualized/blob/master/docs/WindowScroller.md) ([source](https://github.com/hello-pangea/dnd/tree/v16.3.0/stories/src/virtual/react-virtualized/window-list.jsx))
 
 ### [`react-virtuoso`](https://github.com/petyosi/react-virtuoso)
 

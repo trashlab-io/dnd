@@ -10,16 +10,15 @@ The [`TypeScript`](https://www.typescriptlang.org/docs/handbook/intro.html) docu
 
 ## Tested
 
-[![Tested with jest](https://img.shields.io/badge/tested_with-jest-99424f.svg)](https://www.npmjs.com/package/@hello-pangea/dnd) [![Tested with cypress](https://img.shields.io/badge/tested%20with-cypress-brightgreen.svg?style=flat)](https://www.cypress.io/)
+[![Tested with jest](https://img.shields.io/badge/tested_with-jest-99424f.svg)](https://www.npmjs.com/package/@hello-pangea/dnd)
 
-This code base employs a number of different testing strategies including unit, integration, browser and performance tests. Testing various aspects of the system helps to promote its quality and stability.
+This code base employs a number of different testing strategies including unit and integration tests. Testing various aspects of the system helps to promote its quality and stability.
 
 While code coverage is [not a guarantee of code health](https://stackoverflow.com/a/90021/1374236), it is a good indicator. This code base currently sits at **~94% coverage**.
 
 ## Linting
 
 - [`eslint`](https://eslint.org/)
-- [`stylelint`](https://github.com/stylelint/stylelint)
 - [`prettier`](https://github.com/prettier/prettier) - well, not strictly a linter, but close enough
 
 ## Performance
